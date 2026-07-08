@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Farid Rahman — Minecraft Plugin Developer, Web Developer and Founder of Novaryn Studios." />
+  <title>Farid Rahman | Novaryn Studios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header" id="header">
+    <a class="brand" href="#home"><span>F</span>arid</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation"><i class="fa-solid fa-bars"></i></button>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#timeline">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <canvas id="particles" aria-hidden="true"></canvas>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Novaryn Studios · Bangladesh</p>
+        <h1>Hi, I’m <span>Farid Rahman</span></h1>
+        <h2>I build <span id="typed"></span></h2>
+        <p class="hero-copy">A dark, modern portfolio for Minecraft plugin development, Discord automation, web systems, and production-ready server tools.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn ghost" href="#contact">Contact Me</a>
+        </div>
+        <div class="socials" aria-label="Social links">
+          <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://discord.com/" target="_blank" rel="noreferrer" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          <a href="mailto:novarynstudios01@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        </div>
+      </div>
+      <div class="hero-card reveal tilt">
+        <div class="avatar-ring">
+          <div class="avatar">NS</div>
+        </div>
+        <h3>Founder & Developer</h3>
+        <p>Novaryn Studios</p>
+        <div class="status"><span></span> Available for plugin & web work</div>
+      </div>
+      <a class="scroll-down" href="#about" aria-label="Scroll down"><i class="fa-solid fa-angle-down"></i></a>
+    </section>
+
+    <section class="about section" id="about">
+      <h2 class="section-title reveal">About <span>Me</span></h2>
+      <div class="about-grid">
+        <div class="about-panel reveal">
+          <h3>Developer focused on systems that actually work.</h3>
+          <p>I create Minecraft plugins, Discord bots, payment workflows, portfolio sites, wiki systems, and backend tools for gaming communities and digital studios.</p>
+          <p>My work style is simple: clean UI, smooth UX, optimized code, and no random template-slop.</p>
+          <a class="btn primary small" href="#contact">Let’s Build</a>
+        </div>
+        <div class="stats reveal">
+          <div><strong>6+</strong><span>Major Projects</span></div>
+          <div><strong>24/7</strong><span>Server Mindset</span></div>
+          <div><strong>Dark</strong><span>Design Theme</span></div>
+          <div><strong>MC</strong><span>Plugin Focus</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <h2 class="section-title reveal">Skills & <span>Stack</span></h2>
+      <div class="skill-grid reveal">
+        <div class="skill"><i class="fa-brands fa-java"></i><span>Java / Paper</span></div>
+        <div class="skill"><i class="fa-brands fa-python"></i><span>Python Bots</span></div>
+        <div class="skill"><i class="fa-brands fa-js"></i><span>JavaScript</span></div>
+        <div class="skill"><i class="fa-brands fa-html5"></i><span>HTML5</span></div>
+        <div class="skill"><i class="fa-brands fa-css3-alt"></i><span>CSS3</span></div>
+        <div class="skill"><i class="fa-solid fa-database"></i><span>MySQL / MariaDB</span></div>
+        <div class="skill"><i class="fa-brands fa-linux"></i><span>Linux</span></div>
+        <div class="skill"><i class="fa-solid fa-server"></i><span>Pterodactyl</span></div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+      <div class="project-grid">
+        <article class="project-card reveal tilt"><div class="icon"><i class="fa-solid fa-globe"></i></div><h3>Novaryn Studios Website</h3><p>Dark interactive studio website with product pages, client flows, and polished UI.</p><a href="#contact">Details <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="project-card reveal tilt"><div class="icon"><i class="fa-solid fa-bullhorn"></i></div><h3>Novaryn Announcer</h3><p>Minecraft announcement plugin with chat, action bar, titles, sounds, and boss bars.</p><a href="#contact">Details <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="project-card reveal tilt"><div class="icon"><i class="fa-solid fa-bars-progress"></i></div><h3>Novaryn Queue Bar</h3><p>StrikePractice addon showing queue status, kit, mode, elapsed time, and player count.</p><a href="#contact">Details <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="project-card reveal tilt"><div class="icon"><i class="fa-solid fa-route"></i></div><h3>Sniper Region Router</h3><p>Velocity region routing for BD, SG, and NA proxies using saved region logic.</p><a href="#contact">Details <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="project-card reveal tilt"><div class="icon"><i class="fa-solid fa-receipt"></i></div><h3>Nycto Payment Bot</h3><p>Discord payment and invoice workflow with package selection and verification logic.</p><a href="#contact">Details <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="project-card reveal tilt"><div class="icon"><i class="fa-solid fa-book"></i></div><h3>Novaryn Wiki</h3><p>Documentation site for plugins with clean navigation and product-focused pages.</p><a href="#contact">Details <i class="fa-solid fa-arrow-right"></i></a></article>
+      </div>
+    </section>
+
+    <section class="timeline section" id="timeline">
+      <h2 class="section-title reveal">Experience <span>Timeline</span></h2>
+      <div class="timeline-wrap reveal">
+        <div class="timeline-item"><span>2026</span><h3>Founder — Novaryn Studios</h3><p>Building plugin products, wiki systems, studio websites, and client-facing tools.</p></div>
+        <div class="timeline-item"><span>2026</span><h3>Minecraft Server Systems</h3><p>Working with Velocity, Paper/Purpur, StrikePractice, LuckPerms, TAB, and custom addons.</p></div>
+        <div class="timeline-item"><span>2025+</span><h3>Linux & Web Development</h3><p>Daily Linux workflow, static sites, backend prompts, bot systems, and hosting deployment.</p></div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <h2 class="section-title reveal">Contact <span>Me</span></h2>
+      <div class="contact-card reveal">
+        <p>Want a plugin, portfolio, bot, or studio website?</p>
+        <a class="btn primary" href="mailto:novarynstudios01@gmail.com">Email Novaryn Studios</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Farid Rahman · Novaryn Studios</p>
+    <p class="credit">Inspired by the public Portfolio-Website project by jigar-sable. Customize attribution if your fork/license requires it.</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
